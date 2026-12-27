@@ -208,7 +208,7 @@ class Modeller:
     def __init__(self, license):
         self.license = license
         # Store in instance (not class) so it gets pickled
-        self.version = '10.8'
+        self.version = '10.9'
 
     def get_shell_init(self):
         return "module load modeller/%s" % self.version
